@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brodie Remillard</title>
+    <!-- Tailwind CSS for clean, responsive utility styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Inter Google Font for clean, modern typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        html {
+            scroll-behavior: smooth;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-white text-neutral-900 antialiased selection:bg-neutral-200 selection:text-neutral-900">
+
+    <!-- Sticky Minimalist Top Navigation Menu -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-sm border-b border-neutral-200">
+        <div class="max-w-3xl mx-auto px-6 py-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+            <a href="#about" class="text-lg font-semibold tracking-tight text-neutral-900 hover:text-neutral-600 transition-colors">
+                Brodie Remillard
+            </a>
+            <nav aria-label="Primary Navigation" class="flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-neutral-600">
+                <a href="#about" class="hover:text-neutral-900 transition-colors">About</a>
+                <a href="#experience" class="hover:text-neutral-900 transition-colors">Experience</a>
+                <a href="#projects" class="hover:text-neutral-900 transition-colors">Projects</a>
+                <a href="#skills" class="hover:text-neutral-900 transition-colors">Skills</a>
+                <a href="#education" class="hover:text-neutral-900 transition-colors">Education</a>
+                <a href="#interests" class="hover:text-neutral-900 transition-colors">Interests</a>
+                <a href="#contact" class="hover:text-neutral-900 transition-colors">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Single-Column Clean White Content Container -->
+    <main class="max-w-3xl mx-auto px-6 py-12 sm:py-16 space-y-16">
+
+        <!-- About / Hero Section -->
+        <section id="about" class="scroll-mt-24 flex flex-col sm:flex-row items-center sm:items-start gap-8">
+            <!-- Profile Photo using required src="photo.jpg" with clean fallback -->
+            <div class="shrink-0">
+                <img 
+                    src="photo.jpg" 
+                    alt="Brodie Remillard" 
+                    onerror="this.onerror=null; this.src='https://placehold.co/320x320/f3f4f6/1f2937?text=Brodie+Remillard';"
+                    class="w-36 h-36 sm:w-40 sm:h-40 rounded-full object-cover object-top border border-neutral-200 shadow-sm bg-neutral-100"
+                >
+            </div>
+            
+            <div class="text-center sm:text-left space-y-3">
+                <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-neutral-900">
+                    Brodie Remillard
+                </h1>
+                <p class="text-sm sm:text-base font-medium tracking-wide uppercase text-neutral-600">
+                    Business Administration / Finance / Student Leadership
+                </p>
+                <p class="text-sm text-neutral-500">
+                    Grafton, MA &bull; Lowell, MA
+                </p>
+                <p class="text-neutral-700 leading-relaxed pt-1">
+                    Honors Student studying Business Administration and Finance at the University of Massachusetts Lowell (Expected Summer 2029), with a background in Electronics and Engineering from Blackstone Valley Regional Vocational Technical High School, campus orientation leadership, and precision medical manufacturing.
+                </p>
+            </div>
+        </section>
+
+        <hr class="border-neutral-200">
+
+        <!-- Experience Section (Campus Leadership & Work Experience) -->
+        <section id="experience" class="scroll-mt-24 space-y-8">
+            <h2 class="text-xl font-semibold tracking-tight text-neutral-900 border-b border-neutral-200 pb-2">
+                Experience
+            </h2>
+
+            <!-- Campus Leadership Sub-group -->
+            <div class="space-y-6">
+                <h3 class="text-xs font-semibold uppercase tracking-wider text-neutral-500">
+                    Campus Leadership
+                </h3>
+                
+                <div class="space-y-2">
+                    <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1">
+                        <h4 class="text-base font-semibold text-neutral-900">Orientation Leader</h4>
+                        <span class="text-sm text-neutral-500">May 2026 &ndash; Present</span>
+                    </div>
+                    <p class="text-sm font-medium text-neutral-700">
+                        University of Massachusetts Lowell &bull; Lowell, MA
+                    </p>
+                    <ul class="list-disc list-outside ml-5 space-y-1.5 text-sm text-neutral-700 leading-relaxed pt-1">
+                        <li>Lead groups of incoming students through orientation, helping them become familiar with campus life.</li>
+                        <li>Conduct campus tours and guide new students as they learn to navigate the university.</li>
+                        <li>Oversee orientation activities and provide support to help new students feel welcome and participate.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Work Experience Sub-group -->
+            <div class="space-y-6 pt-2">
+                <h3 class="text-xs font-semibold uppercase tracking-wider text-neutral-500">
+                    Work Experience
+                </h3>
+
+                <!-- Role 1: CNC Machine Operator -->
+                <div class="space-y-2">
+                    <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1">
+                        <h4 class="text-base font-semibold text-neutral-900">CNC Machine Operator</h4>
+                        <span class="text-sm text-neutral-500">October 2024 &ndash; July 2025</span>
+                    </div>
+                    <p class="text-sm font-medium text-neutral-700">
+                        Tegra Medical &bull; Franklin, MA
+                    </p>
+                    <ul class="list-disc list-outside ml-5 space-y-1.5 text-sm text-neutral-700 leading-relaxed pt-1">
+                        <li>Operated CNC machines and loaded and unloaded parts in a medical manufacturing environment.</li>
+                        <li>Inspected components for quality and precision while maintaining clean equipment and work areas.</li>
+                    </ul>
+                </div>
+
+                <!-- Role 2: Deli Employee -->
+                <div class="space-y-2">
+                    <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1">
+                        <h4 class="text-base font-semibold text-neutral-900">Deli Employee</h4>
+                        <span class="text-sm text-neutral-500">July 2023 &ndash; December 2024</span>
+                    </div>
+                    <p class="text-sm font-medium text-neutral-700">
+                        Bushel 'N Peck &bull; Grafton, MA
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <hr class="border-neutral-200">
+
+        <!-- Projects Section -->
+        <section id="projects" class="scroll-mt-24 space-y-6">
+            <h2 class="text-xl font-semibold tracking-tight text-neutral-900 border-b border-neutral-200 pb-2">
+                Projects
+            </h2>
+            <div class="rounded-lg border border-neutral-200 bg-neutral-50/60 p-5">
+                <p class="text-sm text-neutral-600">
+                    No projects listed yet.
+                </p>
+            </div>
+        </section>
+
+        <hr class="border-neutral-200">
+
+        <!-- Skills & Certifications Section -->
+        <section id="skills" class="scroll-mt-24 space-y-6">
+            <h2 class="text-xl font-semibold tracking-tight text-neutral-900 border-b border-neutral-200 pb-2">
+                Skills &amp; Certifications
+            </h2>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                <!-- Student Engagement Skills -->
+                <div class="space-y-2.5">
+                    <h3 class="text-sm font-semibold text-neutral-900">Student Engagement</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 text-xs font-medium rounded-full bg-neutral-100 text-neutral-800 border border-neutral-200">Group leadership</span>
+                        <span class="px-3 py-1 text-xs font-medium rounded-full bg-neutral-100 text-neutral-800 border border-neutral-200">Campus tours</span>
+                        <span class="px-3 py-1 text-xs font-medium rounded-full bg-neutral-100 text-neutral-800 border border-neutral-200">Activity supervision</span>
+                        <span class="px-3 py-1 text-xs font-medium rounded-full bg-neutral-100 text-neutral-800 border border-neutral-200">Student support</span>
+                    </div>
+                </div>
+
+                <!-- Technical Skills -->
+                <div class="space-y-2.5">
+                    <h3 class="text-sm font-semibold text-neutral-900">Technical</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 text-xs font-medium rounded-full bg-neutral-100 text-neutral-800 border border-neutral-200">Circuit troubleshooting</span>
+                        <span class="px-3 py-1 text-xs font-medium rounded-full bg-neutral-100 text-neutral-800 border border-neutral-200">Soldering</span>
+                        <span class="px-3 py-1 text-xs font-medium rounded-full bg-neutral-100 text-neutral-800 border border-neutral-200">Oscilloscope operation</span>
+                        <span class="px-3 py-1 text-xs font-medium rounded-full bg-neutral-100 text-neutral-800 border border-neutral-200">Digital multimeter operation</span>
+                        <span class="px-3 py-1 text-xs font-medium rounded-full bg-neutral-100 text-neutral-800 border border-neutral-200">Multisim</span>
+                        <span class="px-3 py-1 text-xs font-medium rounded-full bg-neutral-100 text-neutral-800 border border-neutral-200">Ultiboard</span>
+                        <span class="px-3 py-1 text-xs font-medium rounded-full bg-neutral-100 text-neutral-800 border border-neutral-200">VEX Robotics block programming</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Certifications from Resume -->
+            <div class="pt-2 space-y-2.5">
+                <h3 class="text-sm font-semibold text-neutral-900">Certifications</h3>
+                <ul class="list-disc list-outside ml-5 space-y-1 text-sm text-neutral-700">
+                    <li>ETA DC Technician Certification (2022)</li>
+                    <li>ETA AC Technician Certification (2023)</li>
+                    <li>OSHA 10-Hour General Industry (2022)</li>
+                </ul>
+            </div>
+        </section>
+
+        <hr class="border-neutral-200">
+
+        <!-- Education Section -->
+        <section id="education" class="scroll-mt-24 space-y-6">
+            <h2 class="text-xl font-semibold tracking-tight text-neutral-900 border-b border-neutral-200 pb-2">
+                Education
+            </h2>
+
+            <div class="space-y-6">
+                <!-- University of Massachusetts Lowell -->
+                <div class="space-y-1">
+                    <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1">
+                        <h3 class="text-base font-semibold text-neutral-900">
+                            University of Massachusetts Lowell
+                        </h3>
+                        <span class="text-sm text-neutral-500">Expected Summer 2029</span>
+                    </div>
+                    <p class="text-sm text-neutral-700">
+                        Business Administration, Finance &bull; Honors Student
+                    </p>
+                    <p class="text-sm text-neutral-500">
+                        Lowell, MA
+                    </p>
+                </div>
+
+                <!-- Blackstone Valley Regional Vocational Technical High School -->
+                <div class="space-y-1">
+                    <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1">
+                        <h3 class="text-base font-semibold text-neutral-900">
+                            Blackstone Valley Regional Vocational Technical High School
+                        </h3>
+                        <span class="text-sm text-neutral-500">Class of 2025</span>
+                    </div>
+                    <p class="text-sm text-neutral-700">
+                        Electronics and Engineering
+                    </p>
+                    <p class="text-sm text-neutral-500">
+                        Upton, MA
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <hr class="border-neutral-200">
+
+        <!-- Interests Section -->
+        <section id="interests" class="scroll-mt-24 space-y-6">
+            <h2 class="text-xl font-semibold tracking-tight text-neutral-900 border-b border-neutral-200 pb-2">
+                Interests
+            </h2>
+            <div class="rounded-lg border border-neutral-200 bg-neutral-50/60 p-5">
+                <p class="text-sm text-neutral-600">
+                    No interests or hobbies listed yet.
+                </p>
+            </div>
+        </section>
+
+        <hr class="border-neutral-200">
+
+        <!-- Contact Section -->
+        <section id="contact" class="scroll-mt-24 space-y-4">
+            <h2 class="text-xl font-semibold tracking-tight text-neutral-900 border-b border-neutral-200 pb-2">
+                Contact
+            </h2>
+            <div class="flex flex-col sm:flex-row sm:items-center gap-4 text-sm text-neutral-700">
+                <div>
+                    <span class="font-medium text-neutral-900">Email:</span>
+                    <a href="mailto:Brodie_Remillard@student.uml.edu" class="text-neutral-800 underline decoration-neutral-400 underline-offset-4 hover:text-neutral-950 hover:decoration-neutral-900 transition-colors ml-1">
+                        Brodie_Remillard@student.uml.edu
+                    </a>
+                </div>
+                <button 
+                    type="button" 
+                    id="copy-email-btn"
+                    onclick="copyEmail()"
+                    class="self-start sm:self-auto px-3 py-1.5 text-xs font-medium rounded-md border border-neutral-300 bg-white text-neutral-700 hover:bg-neutral-50 active:bg-neutral-100 transition-colors"
+                >
+                    Copy Email
+                </button>
+                <span id="copy-feedback" class="text-xs text-neutral-500 hidden" role="status">Copied to clipboard</span>
+            </div>
+            <p class="text-sm text-neutral-500">
+                Location: Grafton, MA
+            </p>
+        </section>
+
+    </main>
+
+    <!-- Minimal Footer -->
+    <footer class="border-t border-neutral-200 mt-12">
+        <div class="max-w-3xl mx-auto px-6 py-6 text-xs text-neutral-500 flex flex-col sm:flex-row items-center justify-between gap-2">
+            <p>&copy; 2026 Brodie Remillard</p>
+            <p>Grafton, MA</p>
+        </div>
+    </footer>
+
+    <script>
+        /**
+         * Copies Brodie's email address to the clipboard using document.execCommand
+         * for broad compatibility across browsers and sandboxed environments.
+         */
+        function copyEmail() {
+            const emailText = 'Brodie_Remillard@student.uml.edu';
+            const tempInput = document.createElement('textarea');
+            tempInput.value = emailText;
+            tempInput.setAttribute('readonly', '');
+            tempInput.style.position = 'absolute';
+            tempInput.style.left = '-9999px';
+            document.body.appendChild(tempInput);
+            tempInput.select();
+
+            try {
+                document.execCommand('copy');
+                const feedback = document.getElementById('copy-feedback');
+                feedback.classList.remove('hidden');
+                setTimeout(() => {
+                    feedback.classList.add('hidden');
+                }, 2500);
+            } catch (err) {
+                console.error('Unable to copy email:', err);
+            } finally {
+                document.body.removeChild(tempInput);
+            }
+        }
+    </script>
+</body>
+</html>
